@@ -1,0 +1,58 @@
+{
+  "contentrating": "Everyone",
+  "description": "DeepSeek-chan (鲸鱼娘) — Midnight Windowside Study 60fps Live2D WebGL Wallpaper. Features 4-level living breath, true geometric eyelid curtain blink, coastal breeze curtain-to-hair propagation, unbroken glossy whale tail sway, floating palm spirit-whale, curling coffee steam, animated shooting stars & dappled moonlit ocean.",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "enable_particles": {
+        "order": 100,
+        "text": "Coffee Steam, Shooting Stars & Code Motes",
+        "type": "bool",
+        "value": true
+      },
+      "lighting_story_intensity": {
+        "max": 150,
+        "min": 0,
+        "order": 101,
+        "text": "Aurora, Ocean & Lamp Lighting (%)",
+        "type": "slider",
+        "value": 100
+      },
+      "wind_strength": {
+        "max": 150,
+        "min": 0,
+        "order": 102,
+        "text": "Midnight Coastal Breeze (%)",
+        "type": "slider",
+        "value": 100
+      },
+      "parallax_strength": {
+        "max": 150,
+        "min": 0,
+        "order": 103,
+        "text": "Mouse Parallax (%)",
+        "type": "slider",
+        "value": 65
+      },
+      "micro_acting_enabled": {
+        "order": 104,
+        "text": "Living Breath & Curtain Blink",
+        "type": "bool",
+        "value": true
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": [
+    "Anime",
+    "Relaxing",
+    "Live2D",
+    "DeepSeek",
+    "Night",
+    "Ocean",
+    "2K"
+  ],
+  "title": "DeepSeek-chan — Midnight Windowside Live2D",
+  "type": "web",
+  "version": 1
+}

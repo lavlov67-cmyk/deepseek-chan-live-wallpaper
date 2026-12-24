@@ -1,0 +1,12 @@
+Dual License
+============
+
+1. Source Code (index.html, src/DeepSeekChanHost.cs, JSON manifests): MIT License
+   Copyright (c) 2026 lavlov67-cmyk
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+   and associated documentation files to deal in the Software without restriction.
+
+2. Character Design & Visual Assets (assets/*.webp, preview.jpg): CC BY-NC-SA 4.0
+   Non-commercial community fanwork of DeepSeek-chan (鲸鱼娘 / 大肥鱼), NOT affiliated with DeepSeek.
+   Community character sheet attribution: TreapGoGo/deepseek-whale-girl, shuaizenge/ai-girls,
+   and the original Chinese ACGN community creators (ZipZipPipe, 上善无形, et al.).
